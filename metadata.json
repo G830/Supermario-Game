@@ -1,0 +1,6 @@
+{
+  "name": "Super Plumber Jump",
+  "description": "A retro Super Mario-style platformer game featuring multiple worlds, power-ups, smooth physics, synth chiptune audio, stage editor, and seamless controls for both mobile touch and desktop keyboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
